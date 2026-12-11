@@ -1,0 +1,6 @@
+,Hypothesis,Evidence,Verdict
+H1,Annual breach count increases,NB rate ratio 1.112/yr (95% CI 1.098-1.126); Mann-Kendall p = 4e-07,Supported
+H2a,"Hacking share up, theft/loss down",hacking OR 1.38/yr (4% -> 81%); theft/loss OR 0.68/yr,Supported
+H2b,Top 1% of breaches hold > 50% of individuals,top 1% = 65% (without largest 57%); Gini 0.94,Supported
+H3,"BA involvement -> larger breaches, net of controls",main 0.56x (p = 3e-18); median reg 0.51x; no entity control 0.92x,Not supported per report
+RQ4,State differences (exploratory),"9 states outside 99.8% limits, 5 still outside after removing BA and > 1M breaches; rank correlation 0.94",Descriptive
