@@ -225,7 +225,7 @@ with attribution.
 - matplotlib: https://matplotlib.org/stable/
 - pymannkendall: https://pypi.org/project/pymannkendall/
 
-The OCR portal has no public API; the data was obtained through its CSV export button (see "Getting the data again").
+The OCR portal has no public API; the data was obtained through its CSV export button (see "Getting the data again"). 
 
 ## References
 
